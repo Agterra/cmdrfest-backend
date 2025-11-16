@@ -1,0 +1,21 @@
+meta {
+  name: Table - Rename
+  type: http
+  seq: 17
+}
+
+put {
+  url: http://localhost:3000/tables/:id
+  body: json
+  auth: inherit
+}
+
+params:path {
+  id: a849d2f1-ac79-45e0-b996-cf6d6853e521
+}
+
+body:json {
+  {
+    "name": "Table 2"
+  }
+}

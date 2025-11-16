@@ -1,0 +1,21 @@
+meta {
+  name: Game - Add Table
+  type: http
+  seq: 23
+}
+
+post {
+  url: http://localhost:3000/games/:id/tables
+  body: json
+  auth: inherit
+}
+
+params:path {
+  id: 102246a4-a5e9-4644-98a2-abed70bdd9bb
+}
+
+body:json {
+  {
+    "tableId": "a849d2f1-ac79-45e0-b996-cf6d6853e521"
+  }
+}

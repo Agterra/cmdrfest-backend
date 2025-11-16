@@ -1,0 +1,21 @@
+meta {
+  name: Table - Add Player
+  type: http
+  seq: 20
+}
+
+post {
+  url: http://localhost:3000/tables/:id/players
+  body: json
+  auth: inherit
+}
+
+params:path {
+  id: 26f4178b-06e2-4504-9915-a1d726ca114b
+}
+
+body:json {
+  {
+    "playerId": "5939690a-b96e-492e-ae98-ef8edd545b89"
+  }
+}

@@ -1,0 +1,17 @@
+meta {
+  name: Player - Add New
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:3000/players
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "John Doe"
+  }
+}

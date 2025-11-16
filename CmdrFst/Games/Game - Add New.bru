@@ -1,0 +1,17 @@
+meta {
+  name: Game - Add New
+  type: http
+  seq: 11
+}
+
+post {
+  url: http://localhost:3000/games
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "Commander Fest 2024"
+  }
+}

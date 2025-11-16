@@ -1,0 +1,21 @@
+meta {
+  name: Player - Set Score
+  type: http
+  seq: 8
+}
+
+patch {
+  url: http://localhost:3000/players/:id/score
+  body: json
+  auth: inherit
+}
+
+params:path {
+  id: 550e8400-e29b-41d4-a716-446655440000
+}
+
+body:json {
+  {
+    "score": 42
+  }
+}

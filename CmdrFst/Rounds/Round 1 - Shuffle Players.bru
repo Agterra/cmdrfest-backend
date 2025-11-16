@@ -1,0 +1,15 @@
+meta {
+  name: Round 1 - Shuffle Players
+  type: http
+  seq: 25
+}
+
+post {
+  url: http://localhost:3000/rounds/1/games/:gameId/shuffle
+  body: none
+  auth: inherit
+}
+
+params:path {
+  gameId: 102246a4-a5e9-4644-98a2-abed70bdd9bb
+}

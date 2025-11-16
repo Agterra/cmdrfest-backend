@@ -1,0 +1,15 @@
+meta {
+  name: Round 2 - Get Data
+  type: http
+  seq: 28
+}
+
+get {
+  url: http://localhost:3000/rounds/2/games/:gameId
+  body: none
+  auth: inherit
+}
+
+params:path {
+  gameId: 102246a4-a5e9-4644-98a2-abed70bdd9bb
+}

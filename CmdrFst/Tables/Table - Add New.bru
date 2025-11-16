@@ -1,0 +1,17 @@
+meta {
+  name: Table - Add New
+  type: http
+  seq: 16
+}
+
+post {
+  url: http://localhost:3000/tables
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "Table 1"
+  }
+}

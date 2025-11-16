@@ -1,0 +1,21 @@
+meta {
+  name: Player - Rename
+  type: http
+  seq: 5
+}
+
+put {
+  url: http://localhost:3000/players/:id
+  body: json
+  auth: inherit
+}
+
+params:path {
+  id: 1e771162-539e-492c-b6e0-88d6f01cc43e
+}
+
+body:json {
+  {
+    "name": "Jane Doe"
+  }
+}
